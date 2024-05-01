@@ -156,5 +156,9 @@ const Hackiethon = () => {
 
 ## FAQ
 ### I am getting CORs issue
-1. Check if the function you are exporting in the backend (functions folder) is the same as name as the function you are calling in the front end
-2. Reinstall your node dependencies for the backend
+1. Check if the function you are exporting in the backend (functions folder) is the same name as the function you are calling in the front end
+2. Check if your local backend server is running ( something like http://127.0.0.1:4000/functions )
+3. Reinstall your node dependencies for the backend
+    1. Delete functions/package-lock.json
+    2. Delete functions/node_modules
+    3. Run npm install **WITHIN** functions folder
